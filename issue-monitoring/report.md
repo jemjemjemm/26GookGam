@@ -1,27 +1,27 @@
-# D-Issue 최신 수집 보고 | 2026-11-29T18:27:25.563195+09:00
+# D-Issue 최신 수집 보고 | 2026-11-30T03:15:36.874792+09:00
 
 검토 대기 초안 · 제목·링크 관측 기준 · 사건의 확정 사실이나 본문 AI 분석이 아닙니다.
 
-수집 기사: 2421건 / 네이버 누적: 1640건 / 이번 네이버 신규: 4건.
+수집 기사: 2426건 / 네이버 누적: 1644건 / 이번 네이버 신규: 4건.
 판단 기준: 보관 장부의 기사 URL 단위 집계. RSS와 네이버의 전재·중복 보도가 포함될 수 있습니다.
 
 네이버 연결: 실제 응답 확인 / 검색 조회: 74회 / 수집 범위 상태: ok.
 판단 기준: 페이지 응답 성공으로 연결을 확인합니다. 검색 상한·오류가 있으면 전체 수집 완료로 해석하지 않습니다.
 
 ## 회사별 제목 노출
-- SK: 564/2421건 (23.3%)
-- 현대오일뱅크: 456/2421건 (18.8%)
-- GS: 25/2421건 (1.0%)
-- S-OIL: 26/2421건 (1.1%)
+- SK: 564/2426건 (23.2%)
+- 현대오일뱅크: 456/2426건 (18.8%)
+- GS: 25/2426건 (1.0%)
+- S-OIL: 26/2426건 (1.1%)
 판단 기준: 회사명 제목 언급 기사 ÷ 수집 기사 ×100. 복수 회사 언급 가능. 책임·부정·실제 도달률이 아닙니다.
 
 ## 검색별 수집 범위
 - 정유 담합: 4페이지, 기준일 이후 282건, 상태 scope_boundary_reached
 - 정유사 담합: 6페이지, 기준일 이후 402건, 상태 scope_boundary_reached
-- 정유 가격정보: 12페이지, 기준일 이후 865건, 상태 scope_boundary_reached
+- 정유 가격정보: 12페이지, 기준일 이후 868건, 상태 scope_boundary_reached
 - SK에너지 담합: 6페이지, 기준일 이후 436건, 상태 scope_boundary_reached
 - 현대오일뱅크 담합: 6페이지, 기준일 이후 420건, 상태 scope_boundary_reached
-- SK에너지 현대오일뱅크: 9페이지, 기준일 이후 674건, 상태 scope_boundary_reached
+- SK에너지 현대오일뱅크: 9페이지, 기준일 이후 675건, 상태 scope_boundary_reached
 - 에스케이 에너지 담합: 1페이지, 기준일 이후 1건, 상태 scope_boundary_reached
 - 현대 오일뱅크 담합: 6페이지, 기준일 이후 420건, 상태 scope_boundary_reached
 - 정유 리니언시: 1페이지, 기준일 이후 23건, 상태 scope_boundary_reached
@@ -37,9 +37,14 @@
 댓글·SNS·방송 실제 수집 및 공식 브리핑 원문 연결 대기. 미관측을 무반응으로 해석하지 않습니다. 법 위반·대상·수치의 확정 서술은 보류합니다.
 
 ## 최근 수집 기사 30건
+- 2026-11-30T00:06:00+09:00: [금(금값, 금시세), 고금리·중동 리스크 속 향방은?](<https://www.cbci.co.kr/news/articleView.html?idxno=631545>)
+- 2026-11-29T23:36:00+09:00: [\[오늘의 운세\] 11월 30일 띠별 재물운…자금 활용과 회수의 균형](<https://www.topstarnews.net/news/articleView.html?idxno=16289237>)
+- 2026-11-29T21:22:00+09:00: [주유소 기름값 28주째 내려…전주比 휘발유-0.7원, 경유-0.4원↓](<https://www.energy-news.co.kr/news/articleView.html?idxno=230164>)
+- 2026-11-29T21:22:00+09:00: [\[드론전 위클리(Drone War Weekly)\] 우크라이나 드론 1,300대의 역습…러...](<https://www.ilemonde.com/news/articleView.html?idxno=31097>)
 - 2026-11-29T16:28:00+09:00: [한화 필리, 美 중형 유조선 착공…존스법 면제 선적 3분의 1로](<https://www.g-enews.com/view.php?ud=202611291624416477fbbec65dfb_1>)
 - 2026-11-29T15:52:00+09:00: [4분기 상장사 67% 실적 눈높이 하향⋯ 삼성·하이닉스만 웃는다](<https://www.viva100.com/article/20261129500396>)
 - 2026-11-29T13:04:00+09:00: [주유소 기름값은 25주째 내리는데…정부 '최고가격'은 왜 5개월째 그대...](<https://www.dailyt.co.kr/newsView/dlt202611290008>)
+- 2026-11-29T12:21:10+00:00: [주유소 기름값 28주째 내려…전주比 휘발유-0.7원, 경유-0.4원↓ - 에너지신문](<https://news.google.com/rss/articles/CBMickFVX3lxTE9jQy1fUGpBNm5WXzZVN0xMX2IxNjQ2Z2FiQnZMd1BHcVlFWGNWeGlhYzgwUm9jWVRpZzRZSEVKdHRvY21td2ZjMW9mMUVFYXI2ZlVqWnkyVlhOWlAzb2VYV2ZIamRrbHQ4NVJ0dUtJc0x0Zw?oc=5>)
 - 2026-11-29T11:06:00+09:00: [국제유가 10% 빠졌는데 기름값은 제자리…환율·난방유 변수](<https://www.newsway.co.kr/news/view?ud=2026112911045415926>)
 - 2026-11-29T09:28:00+09:00: [\[서학개미 레이더\] 블프 131억 달러 신기록…비트코인은 6만 달러 아래로](<http://coinreaders.com/274294>)
 - 2026-11-29T08:01:00+09:00: [김앤장, 17년 연속 전문성 1위…대형 로펌 영역별 각축전\[2026 대한민국 ...](<https://magazine.hankyung.com/business/article/202611261163b>)
@@ -58,14 +63,9 @@
 - 2026-11-27T16:18:00+09:00: [주병기 "대기업 수출 최대인데 공급망 파급효과 미미"](<https://www.newscj.com/news/articleView.html?idxno=3452729>)
 - 2026-11-27T15:49:00+09:00: [공정위원장 “대기업 수출 사상 최대에도…공급망 통한 파급효과 미미”](<https://biz.heraldcorp.com/article/10952045?ref=naver>)
 - 2026-11-27T15:28:00+09:00: [주병기 "반도체 수출 호황에도 파급효과 미미…상생협력 필요"](<https://www.edaily.co.kr/News/Read?newsId=02686326645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article>)
-- 2026-11-27T15:24:00+09:00: [주병기 "사상 최대 수출, 공급망 파급효과 미미" 협력사 상생 강조](<https://www.busan.com/view/busan/view.php?code=2026112715234560592>)
 - 2026-11-27T15:24:00+09:00: [주병기 공정위원장 “대기업 수출 최대지만 낙수효과 미미…상생협력 ...](<https://www.etoday.co.kr/news/view/2654006>)
+- 2026-11-27T15:24:00+09:00: [주병기 "사상 최대 수출, 공급망 파급효과 미미" 협력사 상생 강조](<https://www.busan.com/view/busan/view.php?code=2026112715234560592>)
 - 2026-11-27T15:17:00+09:00: [주병기 "사상 최대 수출에도 공급망 파급효과 미미"…상생 강조](<https://www.yna.co.kr/view/AKR20261127105000002?input=1195m>)
 - 2026-11-27T13:00:00+09:00: [\[산업연구원\] 황경인 전략산업분설실장 "美 후판·강관 수급난이 철강 ...](<http://www.snmnews.com/news/articleView.html?idxno=578019>)
-- 2026-11-27T11:34:00+09:00: [\[N2 증시 풍향계\] 로봇주·방산주 줄줄이 급등세…안랩 52주 신고가·윙...](<https://www.news2day.co.kr/article/20261127500141>)
-- 2026-11-27T11:13:00+09:00: [‘최고가격제의 역설’ 알뜰주유소 수도권보다 지방서 더 비싸졌다 \[H-E...](<https://biz.heraldcorp.com/article/10951541?ref=naver>)
-- 2026-11-27T10:56:00+09:00: [사우디 정유시설 일부 가동 중단에 국제유가 상승](<http://www.e2news.com/news/articleView.html?idxno=336534>)
-- 2026-11-27T09:48:00+09:00: [유조선 기뢰 피격 주장 등에 11월26일 국제유가 상승](<https://www.energy-news.co.kr/news/articleView.html?idxno=230138>)
-- 2026-11-27T09:28:00+09:00: [美, 추수감사절 기름값 1.3조원 더 쓴다…'역대 최고' 근접](<https://www.edaily.co.kr/News/Read?newsId=01554726645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article>)
 
 기사 제목은 언론의 표현입니다. 분류·판단의 확정 근거로 사용하기 전 원문과 담당자 검토가 필요합니다.

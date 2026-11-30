@@ -1,50 +1,61 @@
-# D-Issue 최신 수집 보고 | 2026-11-30T09:31:36.805288+09:00
+# D-Issue 최신 수집 보고 | 2026-11-30T17:57:59.289004+09:00
 
 검토 대기 초안 · 제목·링크 관측 기준 · 사건의 확정 사실이나 본문 AI 분석이 아닙니다.
 
-수집 기사: 2430건 / 네이버 누적: 1648건 / 이번 네이버 신규: 4건.
+수집 기사: 2443건 / 네이버 누적: 1657건 / 이번 네이버 신규: 9건.
 판단 기준: 보관 장부의 기사 URL 단위 집계. RSS와 네이버의 전재·중복 보도가 포함될 수 있습니다.
 
 네이버 연결: 실제 응답 확인 / 검색 조회: 74회 / 수집 범위 상태: ok.
 판단 기준: 페이지 응답 성공으로 연결을 확인합니다. 검색 상한·오류가 있으면 전체 수집 완료로 해석하지 않습니다.
 
 ## 회사별 제목 노출
-- SK: 564/2430건 (23.2%)
-- 현대오일뱅크: 456/2430건 (18.8%)
-- GS: 25/2430건 (1.0%)
-- S-OIL: 26/2430건 (1.1%)
+- SK: 567/2443건 (23.2%)
+- 현대오일뱅크: 456/2443건 (18.7%)
+- GS: 25/2443건 (1.0%)
+- S-OIL: 26/2443건 (1.1%)
 판단 기준: 회사명 제목 언급 기사 ÷ 수집 기사 ×100. 복수 회사 언급 가능. 책임·부정·실제 도달률이 아닙니다.
 
 ## 검색별 수집 범위
-- 정유 담합: 4페이지, 기준일 이후 282건, 상태 scope_boundary_reached
-- 정유사 담합: 6페이지, 기준일 이후 402건, 상태 scope_boundary_reached
-- 정유 가격정보: 12페이지, 기준일 이후 872건, 상태 scope_boundary_reached
-- SK에너지 담합: 6페이지, 기준일 이후 436건, 상태 scope_boundary_reached
-- 현대오일뱅크 담합: 6페이지, 기준일 이후 420건, 상태 scope_boundary_reached
-- SK에너지 현대오일뱅크: 9페이지, 기준일 이후 675건, 상태 scope_boundary_reached
+- 정유 담합: 4페이지, 기준일 이후 283건, 상태 scope_boundary_reached
+- 정유사 담합: 6페이지, 기준일 이후 403건, 상태 scope_boundary_reached
+- 정유 가격정보: 12페이지, 기준일 이후 875건, 상태 scope_boundary_reached
+- SK에너지 담합: 6페이지, 기준일 이후 437건, 상태 scope_boundary_reached
+- 현대오일뱅크 담합: 6페이지, 기준일 이후 421건, 상태 scope_boundary_reached
+- SK에너지 현대오일뱅크: 9페이지, 기준일 이후 679건, 상태 scope_boundary_reached
 - 에스케이 에너지 담합: 1페이지, 기준일 이후 1건, 상태 scope_boundary_reached
-- 현대 오일뱅크 담합: 6페이지, 기준일 이후 420건, 상태 scope_boundary_reached
-- 정유 리니언시: 1페이지, 기준일 이후 23건, 상태 scope_boundary_reached
-- 정유 자진신고: 1페이지, 기준일 이후 35건, 상태 scope_boundary_reached
-- 정유 공정위: 4페이지, 기준일 이후 250건, 상태 scope_boundary_reached
-- 유가 담합: 6페이지, 기준일 이후 468건, 상태 scope_boundary_reached
-- 기름값 담합: 2페이지, 기준일 이후 157건, 상태 scope_boundary_reached
-- 휘발유 담합: 4페이지, 기준일 이후 322건, 상태 scope_boundary_reached
-- 경유 담합: 5페이지, 기준일 이후 329건, 상태 scope_boundary_reached
+- 현대 오일뱅크 담합: 6페이지, 기준일 이후 421건, 상태 scope_boundary_reached
+- 정유 리니언시: 1페이지, 기준일 이후 24건, 상태 scope_boundary_reached
+- 정유 자진신고: 1페이지, 기준일 이후 36건, 상태 scope_boundary_reached
+- 정유 공정위: 4페이지, 기준일 이후 251건, 상태 scope_boundary_reached
+- 유가 담합: 6페이지, 기준일 이후 472건, 상태 scope_boundary_reached
+- 기름값 담합: 2페이지, 기준일 이후 158건, 상태 scope_boundary_reached
+- 휘발유 담합: 4페이지, 기준일 이후 323건, 상태 scope_boundary_reached
+- 경유 담합: 5페이지, 기준일 이후 330건, 상태 scope_boundary_reached
 판단 기준: 검색 결과 끝/기준일 이전 도달은 지정 범위 조회 완료. API·호출 예산 상한과 실패는 미완료입니다.
 
 ## 온라인·공식 자료
 댓글·SNS·방송 실제 수집 및 공식 브리핑 원문 연결 대기. 미관측을 무반응으로 해석하지 않습니다. 법 위반·대상·수치의 확정 서술은 보류합니다.
 
 ## 최근 수집 기사 30건
+- 2026-11-30T17:14:00+09:00: [정유업계, 올해 실적 큰폭 개선…2027년 수익성 좌우할 변수는?](<http://www.newsdream.kr/news/articleView.html?idxno=123327>)
+- 2026-11-30T17:00:00+09:00: [누적 영업이익 4조 넘긴 GS, 동해에 15조 AI 데이터센터 첫 삽](<https://www.segye.com/newsView/20261130516347?OutUrl=naver>)
+- 2026-11-30T16:40:00+09:00: [\[코스피 지수선물 옵션\] 삼성전자·SK하이닉스 선물 폭등… 효성중공업...](<https://www.pinpointnews.co.kr/news/articleView.html?idxno=509676>)
+- 2026-11-30T16:34:00+09:00: [OPEC+ 균열에 美까지 가세…K정유·석화, 내년 원가 경쟁력 개선 기대](<https://www.asiatoday.co.kr/kn/view.php?key=20261130010011615>)
+- 2026-11-30T16:30:00+09:00: [오늘의 프리미엄9 콘텐츠 다이제스트(11월 30일)](<https://www.hankyung.com/article/202611309365i>)
+- 2026-11-30T16:04:00+09:00: [KCC 정몽진 '조 단위' 대형 적자를 낸 배경 …어두운 전망이 더 문제](<http://www.nongaek.com/news/articleView.html?idxno=97672>)
+- 2026-11-30T13:53:00+09:00: [KB금융, 내년 전망 밝아…6.8조대 순익에 환원 8% 증가 점친다](<https://www.bloter.net/news/articleView.html?idxno=679982>)
+- 2026-11-30T13:16:00+09:00: [“경쟁사 가격 받아 입금가 올렸다”…정유사 담합 재판서 SK에너지 팀...](<https://www.hinews.co.kr/view.php?ud=202611301309232841cd8b879b3c_48>)
+- 2026-11-30T09:52:00+09:00: [12월 LPG가격 '동결'···석유‧LNG‧전기 대비 경쟁력 고려](<https://www.energy-news.co.kr/news/articleView.html?idxno=230176>)
 - 2026-11-30T09:16:00+09:00: [금시세·금값 30일](<https://www.bntnews.co.kr/article/view/bnt202611300143>)
 - 2026-11-30T08:10:00+09:00: [\[박정식의 국내 주식시황\] 美 반도체 4.7% 급등…코스피 5000선 넘어 5190...](<https://www.newsquest.co.kr/news/articleView.html?idxno=306070>)
+- 2026-11-30T06:53:28+00:00: [탄소 배출권 줄고 값은 뛰고…정유·석화업계 탄소비용 부담 가중 - 아시아투데이](<https://news.google.com/rss/articles/CBMibkFVX3lxTFBhVktpbXBKR0tlVnRaSEp4ZkJ4eVFDRTZVQ0ZNenpPcGRETTdtdEl6SUZMWUFrTFJwZEJnMHo1TkZPaW1sZ1VJdk9BVmpyVGFkQjJfWHoyaWoxSWc2UFI1LUlDeTVxSGdNY2hMd2Jn?oc=5>)
 - 2026-11-30T05:05:00+09:00: [“ℓ당 100원 더 쌌을 것”… 국제 유가 하락에 최고가격제 종료 촉구 목...](<https://www.seoul.co.kr/news/economy/2026/11/30/20261130029004?wlog_tag3=naver>)
+- 2026-11-30T04:14:57+00:00: [“경쟁사 가격 받아 입금가 올렸다”…정유사 담합 재판서 SK에너지 팀장 인정 - 하이뉴스](<https://news.google.com/rss/articles/CBMid0FVX3lxTE9wRkVUdzlIZ2MwcHR1WFZQZHROWUlnOHF4LWk5YWU1VjkxWHByc1IyNFhIeEdvQUJCVUM3bkppY2hMSE1paGdyRUY3QXN6V3ZFY0RPdjZlTVY1dFJxck1JSE1udmpqRVRvTEVncDI0UHFzS29PeGVR?oc=5>)
 - 2026-11-30T04:02:00+09:00: [중동 원유 수출 24% 부족한데 내년 공급 과잉 전망…이란 전쟁이 변수](<https://www.g-enews.com/view.php?ud=2026112921350477289a1f309431_1>)
 - 2026-11-30T00:06:00+09:00: [금(금값, 금시세), 고금리·중동 리스크 속 향방은?](<https://www.cbci.co.kr/news/articleView.html?idxno=631545>)
 - 2026-11-29T23:36:00+09:00: [\[오늘의 운세\] 11월 30일 띠별 재물운…자금 활용과 회수의 균형](<https://www.topstarnews.net/news/articleView.html?idxno=16289237>)
-- 2026-11-29T21:22:00+09:00: [\[드론전 위클리(Drone War Weekly)\] 우크라이나 드론 1,300대의 역습…러...](<https://www.ilemonde.com/news/articleView.html?idxno=31097>)
 - 2026-11-29T21:22:00+09:00: [주유소 기름값 28주째 내려…전주比 휘발유-0.7원, 경유-0.4원↓](<https://www.energy-news.co.kr/news/articleView.html?idxno=230164>)
+- 2026-11-29T21:22:00+09:00: [\[드론전 위클리(Drone War Weekly)\] 우크라이나 드론 1,300대의 역습…러...](<https://www.ilemonde.com/news/articleView.html?idxno=31097>)
 - 2026-11-29T16:28:00+09:00: [한화 필리, 美 중형 유조선 착공…존스법 면제 선적 3분의 1로](<https://www.g-enews.com/view.php?ud=202611291624416477fbbec65dfb_1>)
 - 2026-11-29T15:52:00+09:00: [4분기 상장사 67% 실적 눈높이 하향⋯ 삼성·하이닉스만 웃는다](<https://www.viva100.com/article/20261129500396>)
 - 2026-11-29T13:04:00+09:00: [주유소 기름값은 25주째 내리는데…정부 '최고가격'은 왜 5개월째 그대...](<https://www.dailyt.co.kr/newsView/dlt202611290008>)
@@ -56,16 +67,5 @@
 - 2026-11-28T21:08:00+09:00: [이주완 "삼성전자 4만원까지 내려갈 수도" 4만전자 전망 …이유 주시해...](<https://www.cbci.co.kr/news/articleView.html?idxno=631635>)
 - 2026-11-28T10:16:00+09:00: [월마트·코스트코 질주에 필수소비재 20% 상승…CJ제일제당·오리온도 주...](<https://www.pinpointnews.co.kr/news/articleView.html?idxno=509111>)
 - 2026-11-28T09:20:00+09:00: [금시세·금값 28일](<https://www.bntnews.co.kr/article/view/bnt202611280067>)
-- 2026-11-28T06:26:00+09:00: [세계 석유 공급 과잉 우려에 유가 내리막… 항공·해운주에 볕 들까](<https://www.pinpointnews.co.kr/news/articleView.html?idxno=509069>)
-- 2026-11-28T06:00:00+09:00: [\[임재섭의 파워게임\] 배터리 이은 한중 수소게임…이대로면 같은 수순](<https://www.dt.co.kr/article/12097680?ref=naver>)
-- 2026-11-27T22:08:00+09:00: [\[오늘의 운세\] 11월 28일 띠별 재물운…추진력 살리되 지출 속도 조절](<https://www.topstarnews.net/news/articleView.html?idxno=16288129>)
-- 2026-11-27T22:06:00+09:00: [\[오늘의 띠별 운세\] 11월 28일 나이별 총운…열정을 실속으로](<https://www.topstarnews.net/news/articleView.html?idxno=16288128>)
-- 2026-11-27T20:05:00+09:00: [\[인도증시\] 차익 실현·중동발 유가 급등에 1%대 하락...IT·금융주 동반...](<https://www.newspim.com/news/view/20261127001368>)
-- 2026-11-27T20:02:00+09:00: [주병기 “사상 최대 수출에도 공급망 파급효과 미미”…‘상생 협력’...](<https://www.segye.com/newsView/20261127510207?OutUrl=naver>)
-- 2026-11-27T17:23:00+09:00: [주병기 "반도체 수출 사상 최대인데 온기는 협력사까지 가지 못해"](<https://news.tvchosun.com/site/data/html_dir/2026/11/27/2026112790221.html>)
-- 2026-11-27T17:10:00+09:00: [유가 담합 의혹 2차 증인신문…가격 반영 인정, 쟁점은 '합의 여부'](<https://www.ntoday.co.kr/news/articleView.html?idxno=131191>)
-- 2026-11-27T16:18:00+09:00: [주병기 "대기업 수출 최대인데 공급망 파급효과 미미"](<https://www.newscj.com/news/articleView.html?idxno=3452729>)
-- 2026-11-27T15:49:00+09:00: [공정위원장 “대기업 수출 사상 최대에도…공급망 통한 파급효과 미미”](<https://biz.heraldcorp.com/article/10952045?ref=naver>)
-- 2026-11-27T15:28:00+09:00: [주병기 "반도체 수출 호황에도 파급효과 미미…상생협력 필요"](<https://www.edaily.co.kr/News/Read?newsId=02686326645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article>)
 
 기사 제목은 언론의 표현입니다. 분류·판단의 확정 근거로 사용하기 전 원문과 담당자 검토가 필요합니다.

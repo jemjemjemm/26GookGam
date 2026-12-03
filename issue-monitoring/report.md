@@ -1,33 +1,33 @@
-# D-Issue 최신 수집 보고 | 2026-12-02T18:10:13.520049+09:00
+# D-Issue 최신 수집 보고 | 2026-12-03T20:46:57.589683+09:00
 
 검토 대기 초안 · 제목·링크 관측 기준 · 사건의 확정 사실이나 본문 AI 분석이 아닙니다.
 
-수집 기사: 2712건 / 네이버 누적: 1878건 / 이번 네이버 신규: 97건.
+수집 기사: 2740건 / 네이버 누적: 1903건 / 이번 네이버 신규: 25건.
 판단 기준: 보관 장부의 기사 URL 단위 집계. RSS와 네이버의 전재·중복 보도가 포함될 수 있습니다.
 
 네이버 연결: 실제 응답 확인 / 검색 조회: 79회 / 수집 범위 상태: ok.
 판단 기준: 페이지 응답 성공으로 연결을 확인합니다. 검색 상한·오류가 있으면 전체 수집 완료로 해석하지 않습니다.
 
 ## 회사별 제목 노출
-- SK: 576/2712건 (21.2%)
-- 현대오일뱅크: 459/2712건 (16.9%)
-- GS: 26/2712건 (1.0%)
-- S-OIL: 27/2712건 (1.0%)
+- SK: 577/2740건 (21.1%)
+- 현대오일뱅크: 460/2740건 (16.8%)
+- GS: 26/2740건 (0.9%)
+- S-OIL: 27/2740건 (1.0%)
 판단 기준: 회사명 제목 언급 기사 ÷ 수집 기사 ×100. 복수 회사 언급 가능. 책임·부정·실제 도달률이 아닙니다.
 
 ## 검색별 수집 범위
-- 정유 담합: 4페이지, 기준일 이후 311건, 상태 scope_boundary_reached
-- 정유사 담합: 6페이지, 기준일 이후 431건, 상태 scope_boundary_reached
-- 정유 가격정보: 12페이지, 기준일 이후 895건, 상태 scope_boundary_reached
-- SK에너지 담합: 6페이지, 기준일 이후 456건, 상태 scope_boundary_reached
-- 현대오일뱅크 담합: 6페이지, 기준일 이후 440건, 상태 scope_boundary_reached
-- SK에너지 현대오일뱅크: 12페이지, 기준일 이후 869건, 상태 scope_boundary_reached
+- 정유 담합: 4페이지, 기준일 이후 312건, 상태 scope_boundary_reached
+- 정유사 담합: 6페이지, 기준일 이후 433건, 상태 scope_boundary_reached
+- 정유 가격정보: 12페이지, 기준일 이후 910건, 상태 scope_boundary_reached
+- SK에너지 담합: 6페이지, 기준일 이후 457건, 상태 scope_boundary_reached
+- 현대오일뱅크 담합: 6페이지, 기준일 이후 441건, 상태 scope_boundary_reached
+- SK에너지 현대오일뱅크: 12페이지, 기준일 이후 876건, 상태 scope_boundary_reached
 - 에스케이 에너지 담합: 1페이지, 기준일 이후 1건, 상태 scope_boundary_reached
-- 현대 오일뱅크 담합: 6페이지, 기준일 이후 440건, 상태 scope_boundary_reached
+- 현대 오일뱅크 담합: 6페이지, 기준일 이후 441건, 상태 scope_boundary_reached
 - 정유 리니언시: 1페이지, 기준일 이후 25건, 상태 scope_boundary_reached
 - 정유 자진신고: 1페이지, 기준일 이후 37건, 상태 scope_boundary_reached
-- 정유 공정위: 4페이지, 기준일 이후 257건, 상태 scope_boundary_reached
-- 유가 담합: 7페이지, 기준일 이후 497건, 상태 scope_boundary_reached
+- 정유 공정위: 4페이지, 기준일 이후 258건, 상태 scope_boundary_reached
+- 유가 담합: 7페이지, 기준일 이후 499건, 상태 scope_boundary_reached
 - 기름값 담합: 2페이지, 기준일 이후 167건, 상태 scope_boundary_reached
 - 휘발유 담합: 5페이지, 기준일 이후 340건, 상태 scope_boundary_reached
 - 경유 담합: 5페이지, 기준일 이후 346건, 상태 scope_boundary_reached
@@ -37,35 +37,35 @@
 댓글·SNS·방송 실제 수집 및 공식 브리핑 원문 연결 대기. 미관측을 무반응으로 해석하지 않습니다. 법 위반·대상·수치의 확정 서술은 보류합니다.
 
 ## 최근 수집 기사 30건
+- 2026-12-03T19:12:00+09:00: [AI·성장동력 집중… ‘3대 메가’에 119%↑ 3.7조 \[내년도 예산안 처리...](<https://www.segye.com/newsView/20261203517140?OutUrl=naver>)
+- 2026-12-03T17:34:00+09:00: [\[분석\] 정부비축유 대여·판매 법제화 추진…석유 수급 안정·자원안보...](<https://www.energydaily.co.kr/news/articleView.html?idxno=205805>)
+- 2026-12-03T17:04:00+09:00: [손실보전금 놓고 '낀' 정유업계…주주 소송·정부 눈치에 고심](<https://www.newstopkorea.com/ko-kr/articles/49474>)
+- 2026-12-03T16:32:00+09:00: [\[분석\] 한·에콰도르 SECA 비준…중남미 에너지·핵심광물 공급망 확보 ...](<https://www.energydaily.co.kr/news/articleView.html?idxno=205793>)
+- 2026-12-03T15:22:00+09:00: [고유가에 난방비 부담 가중…정유·화학업계, 취약계층 겨울나기 지원](<https://www.g-enews.com/view.php?ud=20261203143333609424debea800_1>)
+- 2026-12-03T15:21:00+09:00: ["보상액도 선례도 부담"···정유사, 최고가격제 이의신청 '고심'](<http://www.enewstoday.co.kr/news/articleView.html?idxno=2500361>)
+- 2026-12-03T15:13:00+09:00: [러시아, 중동 원유 공급 증가로 인도 시장서 경쟁력 약화..."할인 폭 더...](<https://www.newspim.com/news/view/20261203001071>)
+- 2026-12-03T15:02:00+09:00: [호르무즈 무력 충돌 격화… 이란 "걸프 원유 수출도 막겠다"](<https://www.newscj.com/news/articleView.html?idxno=3454389>)
+- 2026-12-03T13:50:00+09:00: [증권사 4분기 실적 '먹구름'… 톱픽은 삼성증권](<http://www.biztribune.co.kr/news/articleView.html?idxno=363688>)
+- 2026-12-03T13:41:00+09:00: [\[직설\] 저PBR 상장사, '인위적인 주가 누르기'일까?](<https://biz.sbs.co.kr/article_hub/20000350530?division=NAVER>)
+- 2026-12-03T12:12:00+09:00: [11월 4주차 국내 ESG 핫클립](<https://www.impacton.net/news/articleView.html?idxno=30967>)
+- 2026-12-03T11:49:00+09:00: [2026년 말레이시아 산업개관](<http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=200&CONTENTS_NO=1&bbsGbn=403&bbsSn=403&pNttSn=245408>)
+- 2026-12-03T10:54:00+09:00: [\[초격차 기업가\] ⑤ 최종현 (上) 직기 4대로 시작해 정유 제국 건설까지](<https://www.womaneconomy.co.kr/news/articleView.html?idxno=261855>)
+- 2026-12-03T08:28:00+09:00: [美 기업들 러시아산 경유 거부…트럼프·푸틴 합의 무산](<https://www.hankyung.com/article/202612036179i>)
+- 2026-12-03T08:04:03+00:00: [손실보전금 놓고 '낀' 정유업계…주주 소송·정부 눈치에 고심 - 뉴스톱](<https://news.google.com/rss/articles/CBMiXkFVX3lxTE85bWZmTU1TUlpsLXMtZG9aNmMxdDl4UHloV25OckVpck56bzE2ek5WbTZlQ2lVaWlBallLY2tZY3plQTdadmR5R0RSS3BDM2xMZG4tS0JNLUtSc1VwSkE?oc=5>)
+- 2026-12-03T08:00:00+09:00: [\[전국 주요 신문 사설\](3일 조간)](<https://www.yna.co.kr/view/AKR20261203019200011?input=1195m>)
+- 2026-12-03T07:54:00+09:00: [\[이슈\] 석유 최고가격제 '첫 정산' 여진…정부·업계 '2.5조원 간극'](<http://www.sisafocus.co.kr/news/articleView.html?idxno=368363>)
+- 2026-12-03T07:27:00+09:00: [장금상선, UAE 석유기업에 초대형 유조선 10척 매각설](<https://www.kpinews.kr/newsView/1065564759909536>)
+- 2026-12-03T07:08:00+09:00: [국제유가, 호르무즈해협 선박 피격 등 영향 상승세 지속-WTI 배럴당 86달...](<http://www.econonews.co.kr/news/articleView.html?idxno=448079>)
+- 2026-12-03T06:47:03+00:00: [외형보다 이익…HD현대오일뱅크, 비정유 사업 체질 바꾼다 - 데일리한국](<https://news.google.com/rss/articles/CBMib0FVX3lxTE5FeURwVnotVXpBODc4aXAzZnJfSjVTMFNIci14QklxWk1SM25ZRWVXVUZ0enZzUm81aW4ydTF0bWpvLU0yT3ppQ01qN3ViVUNfbzdpelotT3h6d05XOVhBWTltNHNtQ3V1YjJvNXk0c9IBc0FVX3lxTE5KTkZtUkhuUHZOcWl5b3ZxYVBvRC1WVUJZN1lHM2xqZ0ZmLWFiX0R2eTlIeFZWNWg1N1Bwa0VMNEVOQzRqMEp4TC1pNTFVcW1ma014ZHBhc0ozTkZHVzhhaDBzbDJ2VDAwRThBVUQ2eVYyZUk?oc=5>)
+- 2026-12-03T05:27:00+09:00: [유가 이틀째 상승…호르무즈해협 긴장에도 공급 과잉에 상승폭 제한](<https://www.news1.kr/world/international-economy/6374154>)
+- 2026-12-03T00:31:00+09:00: [석유협회 “최고가격제는 최후 수단… 안정땐 시장 기능 회복해야”](<https://www.donga.com/news/Economy/article/all/20261202/135132964/2>)
+- 2026-12-02T22:18:00+09:00: [오늘의운세 12월 3일 띠별재물운](<https://www.topstarnews.net/news/articleView.html?idxno=16291711>)
+- 2026-12-02T21:42:00+09:00: [석유 최고가격제 손실보전액 충돌…법적 대응 가나](<https://www.ulsanpress.net/news/articleView.html?idxno=588128>)
+- 2026-12-02T19:04:00+09:00: [“최고가격제는 최후 수단… 시장기능 회복해야”](<https://www.dt.co.kr/article/12098608?ref=naver>)
+- 2026-12-02T18:32:00+09:00: [석유 최고가격제 첫 정산부터 삐걱…정유업계, 출구전략 요구](<https://www.thepublic.kr/news/articleView.html?idxno=329621>)
 - 2026-12-02T17:58:00+09:00: [3조 손실, 보전금 1조만 주겠다는 정부…정유사 “정당한 보상 해 달라...](<https://www.ceoscoredaily.com/page/view/2026120213581049811>)
 - 2026-12-02T17:50:00+09:00: [\[담합망국\] SK에너지① 최태원의 슬기로운 리니언시 활용법?](<https://www.globale.co.kr/news/articleView.html?idxno=41994>)
 - 2026-12-02T17:44:00+09:00: [석유협회 "최고가격제는 최후 수단... 시장가격 기능 회복해야"](<https://www.hankookilbo.com/news/article/A2026120214260002851?did=NA>)
 - 2026-12-02T17:36:00+09:00: [기대 밑돈 최고가 보상 … 정유사들, 회계처리 방식 '쉬쉬'](<https://www.mk.co.kr/article/12224225>)
-- 2026-12-02T17:20:00+09:00: [석유 최고가격제 9개월...정유업계 '수급 안정 기여, 단계적 정상화 필...](<http://www.e-platform.net/news/articleView.html?idxno=107533>)
-- 2026-12-02T17:08:00+09:00: [\[단독\] GS칼텍스·에쓰오일, 400% 보상에도 임협 부결...정유업계 임단협...](<https://www.ajunews.com/view/20261202165643139>)
-- 2026-12-02T17:02:00+09:00: [정유사 손실보전액 1조 원 확정…정부·업계 셈법 온도차](<https://www.g-enews.com/view.php?ud=20261202110846112112616b072_1>)
-- 2026-12-02T16:52:00+09:00: [“반도체? 비싸면 덜 쓰지, 뭐”…삼전·닉스 ‘비관론’ 나오는데 어쩌...](<https://www.mk.co.kr/article/12224124>)
-- 2026-12-02T16:42:00+09:00: [\[TOP's Pick\] \[중후장대\] OCI, SK실트론과 8065억 폴리실리콘 공급계약 外](<https://www.topdaily.kr/articles/113262>)
-- 2026-12-02T16:42:00+09:00: [정유업계 “국제유가 안정세…‘최고가격제’ 출구전략 논의를”](<https://www.hani.co.kr/arti/economy/economy_general/1290204.html>)
-- 2026-12-02T16:30:00+09:00: [\[거래소 기관\] 두산·산일전기·LS ELECTRIC 매수…SK하이닉스는 대량 매...](<https://www.pinpointnews.co.kr/news/articleView.html?idxno=510499>)
-- 2026-12-02T16:12:00+09:00: [3.6조 손실 주장했는데…정유업계, 1조원대 보전안 수용할까](<https://www.newsway.co.kr/news/view?ud=2026120216005015926>)
-- 2026-12-02T16:10:00+09:00: [대한석유협회 “석유 최고가격제는 최후의 수단…안정되면 시장 기능 회...](<https://www.donga.com/news/Economy/article/all/20261202/135130206/1>)
-- 2026-12-02T16:04:00+09:00: [석유 최고가격제 손실보전 1조원…정유업계 "정상화 필요"](<https://www.mstoday.co.kr/news/articleView.html?idxno=200673>)
-- 2026-12-02T16:02:00+09:00: [정유사 기대액과 2.5조원 차이…손실보전금 확정에 연말 실적 촉각](<https://www.pointdaily.co.kr/news/articleView.html?idxno=328405>)
-- 2026-12-02T16:02:00+09:00: [\[김병헌의 체인지\] 기업의 적정 이윤은 누가 결정하는가](<https://www.ekn.kr/web/view.php?key=20261202020590375>)
-- 2026-12-02T15:56:00+09:00: [정부 vs 정유업계 '최고가격제'보전 괴리 심각...석유협회 "시장 기능 회...](<https://hbnpress.com/news/view/1065595047784435>)
-- 2026-12-02T15:54:00+09:00: [정유업계, 최고가격제 1조 손실보전 확정에 '출구전략' 요구](<https://www.bloter.net/news/articleView.html?idxno=680216>)
-- 2026-12-02T15:54:00+09:00: [석유 최고가격제 9개월 협조했지만…1조원대 손실보전액에 정유사들 '속...](<https://www.ddaily.co.kr/page/view/2026120215393520591>)
-- 2026-12-02T15:49:00+09:00: [정유업계 "석유 최고가격제 종료가 바람직…시장 기능 회복해야"](<https://zdnet.co.kr/view/?no=20261202154800>)
-- 2026-12-02T15:32:00+09:00: [석유 최고가격제 '동상이몽'…정유업계, '세 토막 보전금'에 셈법 복잡](<https://www.asiatime.co.kr/article/20261202500286>)
-- 2026-12-02T15:20:00+09:00: [석유 최고가격제에 '수출 12%↓'…대한석유협회 "시장기능 회복이 바람...](<https://www.newsian.co.kr/news/articleView.html?idxno=102489>)
-- 2026-12-02T15:19:00+09:00: [석유 최고가격제 손실보전 2.5조 간극…국제 투자분쟁 번지나](<https://www.edaily.co.kr/News/Read?newsId=03453846645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article>)
-- 2026-12-02T15:10:00+09:00: [석유 최고가격제 첫 정산 2.5조원 격차··· 정유업계 손실보전 논란](<https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308227>)
-- 2026-12-02T15:01:00+09:00: [석유협회 “최고가격제는 예외적 최후수단… 시장가격 기능 회복해야”](<https://www.chosun.com/economy/industry-company/2026/12/02/WH7S7FZIRBDXZMWY7ENQHEF7UE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news>)
-- 2026-12-02T14:56:00+09:00: [정유업계 "석유 최고가격제 협조 최선…국제유가 안정에 시장기능 회복...](<https://www.dailian.co.kr/news/view/1722543/?sc=Naver>)
-- 2026-12-02T14:50:00+09:00: [정유업계, 석유 최고가격제 출구전략 촉구… "시장 기능 회복해야"](<https://www.newscj.com/news/articleView.html?idxno=3454096>)
-- 2026-12-02T14:42:00+09:00: [석유협회 "최고가격제 손실보상·출구전략, 헌법상 정당한 보상 원칙 따...](<https://biz.newdaily.co.kr/site/data/html/2026/12/02/2026120250229.html>)
-- 2026-12-02T14:38:00+09:00: [석유협회 “최고가격제는 최후수단…안정시 시장 기능 회복해야”](<https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728220&ref=A>)
-- 2026-12-02T14:32:00+09:00: [정유업계 "석유 최고가격제 출구 논의하자"⋯수출 12% 급감](<http://www.inews24.com/view/2032851>)
 
 기사 제목은 언론의 표현입니다. 분류·판단의 확정 근거로 사용하기 전 원문과 담당자 검토가 필요합니다.

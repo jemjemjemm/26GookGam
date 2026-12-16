@@ -1,24 +1,24 @@
-# D-Issue 최신 수집 보고 | 2026-12-16T19:10:48.404905+09:00
+# D-Issue 최신 수집 보고 | 2026-12-17T04:58:20.438713+09:00
 
 검토 대기 초안 · 제목·링크 관측 기준 · 사건의 확정 사실이나 본문 AI 분석이 아닙니다.
 
-수집 기사: 3016건 / 네이버 누적: 2088건 / 이번 네이버 신규: 14건.
+수집 기사: 3021건 / 네이버 누적: 2090건 / 이번 네이버 신규: 2건.
 판단 기준: 보관 장부의 기사 URL 단위 집계. RSS와 네이버의 전재·중복 보도가 포함될 수 있습니다.
 
 네이버 연결: 실제 응답 확인 / 검색 조회: 82회 / 수집 범위 상태: ok.
 판단 기준: 페이지 응답 성공으로 연결을 확인합니다. 검색 상한·오류가 있으면 전체 수집 완료로 해석하지 않습니다.
 
 ## 회사별 제목 노출
-- SK: 588/3016건 (19.5%)
-- 현대오일뱅크: 470/3016건 (15.6%)
-- GS: 27/3016건 (0.9%)
-- S-OIL: 33/3016건 (1.1%)
+- SK: 588/3021건 (19.5%)
+- 현대오일뱅크: 470/3021건 (15.6%)
+- GS: 27/3021건 (0.9%)
+- S-OIL: 33/3021건 (1.1%)
 판단 기준: 회사명 제목 언급 기사 ÷ 수집 기사 ×100. 복수 회사 언급 가능. 책임·부정·실제 도달률이 아닙니다.
 
 ## 검색별 수집 범위
 - 정유 담합: 4페이지, 기준일 이후 324건, 상태 scope_boundary_reached
 - 정유사 담합: 6페이지, 기준일 이후 444건, 상태 scope_boundary_reached
-- 정유 가격정보: 13페이지, 기준일 이후 995건, 상태 scope_boundary_reached
+- 정유 가격정보: 13페이지, 기준일 이후 996건, 상태 scope_boundary_reached
 - SK에너지 담합: 6페이지, 기준일 이후 468건, 상태 scope_boundary_reached
 - 현대오일뱅크 담합: 6페이지, 기준일 이후 453건, 상태 scope_boundary_reached
 - SK에너지 현대오일뱅크: 13페이지, 기준일 이후 946건, 상태 scope_boundary_reached
@@ -27,7 +27,7 @@
 - 정유 리니언시: 1페이지, 기준일 이후 25건, 상태 scope_boundary_reached
 - 정유 자진신고: 1페이지, 기준일 이후 37건, 상태 scope_boundary_reached
 - 정유 공정위: 4페이지, 기준일 이후 266건, 상태 scope_boundary_reached
-- 유가 담합: 7페이지, 기준일 이후 534건, 상태 scope_boundary_reached
+- 유가 담합: 7페이지, 기준일 이후 535건, 상태 scope_boundary_reached
 - 기름값 담합: 3페이지, 기준일 이후 176건, 상태 scope_boundary_reached
 - 휘발유 담합: 5페이지, 기준일 이후 351건, 상태 scope_boundary_reached
 - 경유 담합: 5페이지, 기준일 이후 354건, 상태 scope_boundary_reached
@@ -37,11 +37,13 @@
 댓글·SNS·방송 실제 수집 및 공식 브리핑 원문 연결 대기. 미관측을 무반응으로 해석하지 않습니다. 법 위반·대상·수치의 확정 서술은 보류합니다.
 
 ## 최근 수집 기사 30건
+- 2026-12-16T22:22:00+09:00: [오늘의운세 12월 17일 띠별재물운세](<https://www.topstarnews.net/news/articleView.html?idxno=16302651>)
+- 2026-12-16T20:02:00+09:00: [코스피, 장중 '5천선' 이탈…5040으로 반등](<https://www.koreareport.co.kr/news/articleView.html?idxno=56037>)
 - 2026-12-16T17:14:00+09:00: [코스피, 장 초반 4900선 붕괴 딛고 저가매수세에 5000선 지켜](<https://www.delighti.co.kr/news/articleView.html?idxno=126924>)
 - 2026-12-16T16:30:00+09:00: [코스피, 장중 4,860선까지 밀렸다가 반등...반도체주 강세에 5,000선 사수](<https://www.m-economynews.com/news/article.html?no=74488>)
 - 2026-12-16T16:22:00+09:00: [\[SK지오센트릭 리스크\] 김원기, 재활용 합작사업 잇단 종료… 울산 NCC 재...](<https://www.newsclaim.co.kr/news/articleView.html?idxno=3087185>)
-- 2026-12-16T16:14:00+09:00: [\[KDF 시황\] "장중 4800선까지 밀렸는데"…코스피, 반도체·은행주 반등에...](<http://www.kdfnews.com/news/articleView.html?idxno=192360>)
 - 2026-12-16T16:14:00+09:00: [\[거래소 기관\] 삼성전자·삼성전기 집중 매수…SK하이닉스 NAVER는 팔았다](<https://www.pinpointnews.co.kr/news/articleView.html?idxno=514854>)
+- 2026-12-16T16:14:00+09:00: [\[KDF 시황\] "장중 4800선까지 밀렸는데"…코스피, 반도체·은행주 반등에...](<http://www.kdfnews.com/news/articleView.html?idxno=192360>)
 - 2026-12-16T16:09:00+09:00: [\[오늘의증시\] 4800선 내주더니 '급락' 극복...삼전닉스 반등에 5000피 '턱...](<https://economist.co.kr/article/view/ecn202612160045>)
 - 2026-12-16T15:53:00+09:00: [\[특징주\] 공정위 담합·리베이트 의혹 조사 탓?…건설주 이틀째 약세(종...](<https://www.yna.co.kr/view/AKR20261216057151008?input=1195m>)
 - 2026-12-16T15:44:00+09:00: [코스피, 삼전·닉스 반등에 강보합…외인 9일째 '팔자'](<https://www.straightnews.co.kr/news/articleView.html?idxno=317812>)
@@ -53,8 +55,10 @@
 - 2026-12-16T08:02:00+09:00: [석유최고가 6개월 만에 60원 인하..3분기 보전금 약 1조원 잠정](<https://kpenews.com/View.aspx?No=4360262>)
 - 2026-12-16T07:46:00+09:00: [트럼프 ‘美 원유-中 정제유 교환’ 구상 급부상… “兩國 강점 결합한...](<https://www.g-enews.com/view.php?ud=2026121607433287010c8c1c064d_1>)
 - 2026-12-16T06:38:00+09:00: [젠슨 황 사태의 아이러니, 중국의 기술 자립 앞당기나](<https://www.sisain.co.kr/news/articleView.html?idxno=58930>)
+- 2026-12-16T06:02:10+00:00: [\[2026 석유 · 석유화학 부문 결산\] 중동발 원유 · 나프타 수급 불안 심화 - 투데이에너지](<https://news.google.com/rss/articles/CBMibkFVX3lxTE8zd0hwZFIwYl9qSjdDVWtmb3laTElINkFJeTZrNUpCRlV1OUxCNGFzek5UbXNxVDZkNVdEeS1uc014cXFXTWNDZEFkV2RJM3JBY2dMMVlHeTl1dDNoREl2clhIR0NMeTR1azZYbXdn?oc=5>)
 - 2026-12-16T05:00:00+09:00: [식품업계, 내년 덩치 키워도 실속은 '고민'](<https://www.shinailbo.co.kr/news/articleView.html?idxno=5095163>)
 - 2026-12-16T03:10:52+00:00: [정유업계 누적 손실 5조7000억원 추산…정부 보전금은 2조원대 - 뉴스저널리즘](<https://news.google.com/rss/articles/CBMia0FVX3lxTFA5TER0RXdYZHQ0Uzd0My1GbkZSU0dxUldWSWVIbFllM2ozSERtcUl4SDBPdzU3Wjd0bUVoQ0ExVU13UDhUaENYakhwNjFnSWdPS1gweUxBRERHdUJoTmZpbXpmSVU1RnhSUldV?oc=5>)
+- 2026-12-16T01:47:00+00:00: [한솔제지, 실적 반등·리니언시 효과에도 재무 부담 여전 - 톱데일리](<https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FMjNzTjdhV1NseDVuZFNBN0RBYXpDWGc1QXFVOGZDQWY0NUk2VW1aTnV6dkZHQ3dxbXo4ZVZ4SDNLVmdTeTFOWUhpSVNXRDIy?oc=5>)
 - 2026-12-16T01:47:00+00:00: [한솔제지, 실적 반등·리니언시 효과에도 재무 부담 여전 - 톱데일리](<https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SbE1CXzhTVEhrNTRWd0N5QUo5a0FJeF8tNUZpcEc4dGxkQWZtNUx4aW1aaHFZSWZLQjNJWlYtaENqWlRQQ0R2VV84b3V5LUk?oc=5>)
 - 2026-12-15T18:10:00+09:00: [KB증권 강진두 '원톱' 체제···자본 확충 발판으로 성장 모색](<http://www.finomy.com/news/articleView.html?idxno=270072>)
 - 2026-12-15T17:28:00+09:00: [AI가 주유소 기름값을 담합시켰나? 소비자들 집단소송](<https://thedrive.co.kr/news/newsview.php?ncode=1065601399141558>)
@@ -63,9 +67,5 @@
 - 2026-12-15T17:06:00+09:00: [정유는 흑자·배터리는 적자…SK이노 성과급 셈법](<https://www.newsway.co.kr/news/view?ud=2026121516023853892>)
 - 2026-12-15T16:04:00+09:00: [4대 금융 순익 20조 시대 눈앞…금리·비은행·일회성 비용에 성적표 갈...](<http://www.opinionnews.co.kr/news/articleView.html?idxno=148392>)
 - 2026-12-15T15:40:00+09:00: ['순익 20조 클럽' 문턱 선 4대 금융···마진 정체·과징금이 막판 변수](<https://www.smartbizn.com/news/articleView.html?idxno=162527>)
-- 2026-12-15T15:32:00+09:00: [17주 연속 주간 낙폭 1원 안팎이던 주유소 기름값...이달 말 하락폭 확대...](<https://www.asiaa.co.kr/news/articleView.html?idxno=276112>)
-- 2026-12-15T14:32:00+09:00: [최고가 60원 내렸는데…주유소 휘발유는 나흘간 17원만 반영](<https://news.mtn.co.kr/article/2026121514295249952>)
-- 2026-12-15T14:18:00+09:00: [역대급 실적에도 웃지 못하는 정유업계…최고가격제 변수](<http://www.issuenbiz.com/news/articleView.html?idxno=82669>)
-- 2026-12-15T13:04:00+09:00: [\[‘2027년 경제정책방향’ 내주 발표\] 4% 육박 성장세 속 ‘양극화 해법...](<https://www.naeil.com/news/read/612374?ref=naver>)
 
 기사 제목은 언론의 표현입니다. 분류·판단의 확정 근거로 사용하기 전 원문과 담당자 검토가 필요합니다.

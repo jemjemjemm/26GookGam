@@ -1,8 +1,8 @@
-# D-Issue 최신 수집 보고 | 2026-12-17T23:40:23.807271+09:00
+# D-Issue 최신 수집 보고 | 2026-12-18T04:25:25.773674+09:00
 
 검토 대기 초안 · 제목·링크 관측 기준 · 사건의 확정 사실이나 본문 AI 분석이 아닙니다.
 
-수집 기사: 3063건 / 네이버 누적: 2129건 / 이번 네이버 신규: 32건.
+수집 기사: 3063건 / 네이버 누적: 2129건 / 이번 네이버 신규: 0건.
 판단 기준: 보관 장부의 기사 URL 단위 집계. RSS와 네이버의 전재·중복 보도가 포함될 수 있습니다.
 
 네이버 연결: 실제 응답 확인 / 검색 조회: 82회 / 수집 범위 상태: partial.
@@ -44,8 +44,8 @@
 - 2026-12-17T18:24:00+09:00: [SK이노베이션 글로벌 기업 '비톨' 전략적 투자 유치, SK인천석유화학 지...](<https://www.businesspost.co.kr/BP?command=article_view&num=454786>)
 - 2026-12-17T18:14:00+09:00: [\[Biz 포커스\] 비톨에 인천석화 50% 넘긴 SK이노…'재무 개선·원유 다각...](<https://www.newsian.co.kr/news/articleView.html?idxno=103436>)
 - 2026-12-17T18:12:00+09:00: [SK이노베이션, 비톨에 SK인천석유화학 지분 50% 매각···글로벌 공동경...](<https://www.smartbizn.com/news/articleView.html?idxno=162820>)
-- 2026-12-17T18:04:00+09:00: [SK이노, 비톨과 SK인천석유화학 공동경영… 9185억원 규모 지분 매각](<https://www.industrynews.co.kr/news/articleView.html?idxno=91765>)
 - 2026-12-17T18:04:00+09:00: [SK이노, 인천석화 지분 절반 매각…정유사업 수익구조 개편](<http://www.4th.kr/news/articleView.html?idxno=2124433>)
+- 2026-12-17T18:04:00+09:00: [SK이노, 비톨과 SK인천석유화학 공동경영… 9185억원 규모 지분 매각](<https://www.industrynews.co.kr/news/articleView.html?idxno=91765>)
 - 2026-12-17T18:00:00+09:00: [SK이노베이션, 비톨에 SK인천석유화학 지분 50% 매각…9185억원 규모](<https://www.pointdaily.co.kr/news/articleView.html?idxno=330469>)
 - 2026-12-17T17:50:00+09:00: [SK이노베이션, SK인천석유화학 지분 50% 비톨에 매각...9185억원 확보](<https://www.joongangenews.com/news/articleView.html?idxno=571944>)
 - 2026-12-17T17:47:00+09:00: [SK이노, 비톨에 인천석유화학 지분 50% 매각… 공동경영 나선다](<https://www.chosun.com/economy/industry-company/2026/12/17/VKOSAUO4RBEGLCVPWG2QDVKFUM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news>)
@@ -53,19 +53,19 @@
 - 2026-12-17T17:42:00+09:00: [SK이노베이션, 비톨과 SK인천석유화학 공동경영…글로벌 경쟁력 강화](<https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171725142160875>)
 - 2026-12-17T17:40:00+09:00: [SK이노베이션, SK인천석유화학 지분 50% 비톨에 판다…공동경영 체제로](<https://www.seoultimes.news/news/article.html?no=2000103678>)
 - 2026-12-17T17:30:00+09:00: [SK이노베이션·비톨, SK인천석유화학 공동경영](<https://www.sidae.com/article/2026121717162334589>)
-- 2026-12-17T17:24:00+09:00: [SK이노, SK인천석유화학 지분 50% 비톨에 매각 … 공동경영](<https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750344.html>)
 - 2026-12-17T17:24:00+09:00: [SK이노베이션, 글로벌 에너지 공룡 비톨과 손잡는다…SK인천석유화학 공...](<https://www.eroun.net/news/articleView.html?idxno=99502>)
+- 2026-12-17T17:24:00+09:00: [SK이노, SK인천석유화학 지분 50% 비톨에 매각 … 공동경영](<https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750344.html>)
 - 2026-12-17T17:22:00+09:00: [SK이노, 비톨과 SK인천석유화학 공동경영 통해 글로벌 경쟁력↑](<https://www.ajunews.com/view/20261217170002189>)
 - 2026-12-17T17:20:00+09:00: [SK이노베이션, SK인천석유화학 지분 절반 비톨에 매각…공동경영 추진](<https://www.fetv.co.kr/news/articleView.html?idxno=315580>)
 - 2026-12-17T17:18:00+09:00: [SK이노베이션, 비톨서 9000억원 투자 유치…SK인천석유화학 공동경영](<https://www.delighti.co.kr/news/articleView.html?idxno=127001>)
 - 2026-12-17T17:14:00+09:00: [SK인천석유화학, 지분 50% 비톨에 매각·공동경영 본격화…9185억여원 확...](<https://www.kukinews.com/article/view/kuk202612170196?mtm_campaign=naver>)
-- 2026-12-17T17:12:00+09:00: [SK이노베이션, SK인천석유화학 지분 50% 9185억에 매각 추진…비톨과 공...](<http://www.popcornnews.net/news/articleView.html?idxno=144596>)
-- 2026-12-17T17:12:00+09:00: [SK인천석유화학, SK이노·비톨 '50대 50' 공동경영 체제로](<https://view.asiae.co.kr/article/2026121717122381473>)
-- 2026-12-17T17:12:00+09:00: [SK이노베이션, 비톨과 SK인천석유화학 공동경영](<https://www.businesskorea.co.kr/news/articleView.html?idxno=284051>)
 - 2026-12-17T17:12:00+09:00: [SK이노, 인천석유화학 공동경영 전환](<https://dealsite.co.kr/articles/174893>)
+- 2026-12-17T17:12:00+09:00: [SK이노베이션, 비톨과 SK인천석유화학 공동경영](<https://www.businesskorea.co.kr/news/articleView.html?idxno=284051>)
+- 2026-12-17T17:12:00+09:00: [SK인천석유화학, SK이노·비톨 '50대 50' 공동경영 체제로](<https://view.asiae.co.kr/article/2026121717122381473>)
+- 2026-12-17T17:12:00+09:00: [SK이노베이션, SK인천석유화학 지분 50% 9185억에 매각 추진…비톨과 공...](<http://www.popcornnews.net/news/articleView.html?idxno=144596>)
 - 2026-12-17T17:10:00+09:00: [SK이노, 비톨에 인천석화 지분 50% 매각…“9185억원 규모”](<https://www.mydaily.co.kr/page/view/2026121717063754602>)
 - 2026-12-17T17:07:00+09:00: [SK이노, 인천석화 지분 50% 비톨에 투자…공동경영 추진](<https://www.edaily.co.kr/News/Read?newsId=04054086645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article>)
-- 2026-12-17T17:04:00+09:00: [SK이노, 세계 최대 에너지 트레이딩사 비톨과 맞손…인천석화 공동경영...](<https://www.etoday.co.kr/news/view/2662385>)
+- 2026-12-17T17:04:00+09:00: [SK이노베이션, 비톨과 SK인천석유화학 공동경영…글로벌 사업망 결합](<https://www.press9.kr/news/articleView.html?idxno=90429>)
 - 2026-12-17T17:04:00+09:00: [SK이노, 인천석화 지분 50% 비톨에 매각…9185억원 규모](<http://www.hansbiz.co.kr/news/articleView.html?idxno=895703>)
 
 기사 제목은 언론의 표현입니다. 분류·판단의 확정 근거로 사용하기 전 원문과 담당자 검토가 필요합니다.

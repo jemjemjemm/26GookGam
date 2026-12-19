@@ -1,18 +1,18 @@
-# D-Issue 최신 수집 보고 | 2026-12-19T11:44:58.438212+09:00
+# D-Issue 최신 수집 보고 | 2026-12-19T17:42:56.272976+09:00
 
 검토 대기 초안 · 제목·링크 관측 기준 · 사건의 확정 사실이나 본문 AI 분석이 아닙니다.
 
-수집 기사: 3089건 / 네이버 누적: 2150건 / 이번 네이버 신규: 0건.
+수집 기사: 3096건 / 네이버 누적: 2152건 / 이번 네이버 신규: 2건.
 판단 기준: 보관 장부의 기사 URL 단위 집계. RSS와 네이버의 전재·중복 보도가 포함될 수 있습니다.
 
 네이버 연결: 실제 응답 확인 / 검색 조회: 82회 / 수집 범위 상태: partial.
 판단 기준: 페이지 응답 성공으로 연결을 확인합니다. 검색 상한·오류가 있으면 전체 수집 완료로 해석하지 않습니다.
 
 ## 회사별 제목 노출
-- SK: 630/3089건 (20.4%)
-- 현대오일뱅크: 470/3089건 (15.2%)
-- GS: 27/3089건 (0.9%)
-- S-OIL: 33/3089건 (1.1%)
+- SK: 630/3096건 (20.3%)
+- 현대오일뱅크: 470/3096건 (15.2%)
+- GS: 27/3096건 (0.9%)
+- S-OIL: 33/3096건 (1.1%)
 판단 기준: 회사명 제목 언급 기사 ÷ 수집 기사 ×100. 복수 회사 언급 가능. 책임·부정·실제 도달률이 아닙니다.
 
 ## 검색별 수집 범위
@@ -37,6 +37,8 @@
 댓글·SNS·방송 실제 수집 및 공식 브리핑 원문 연결 대기. 미관측을 무반응으로 해석하지 않습니다. 법 위반·대상·수치의 확정 서술은 보류합니다.
 
 ## 최근 수집 기사 30건
+- 2026-12-19T14:26:00+09:00: [전국 주유소 기름값 31주째 하락…서울 휘발유 5주 연속 1800원대](<https://www.dailian.co.kr/news/view/1729424/?sc=Naver>)
+- 2026-12-19T13:48:00+09:00: [주유소 기름값 31주째 하락···내년 유가 안정 기대감 ‘솔솔’](<https://www.ekn.kr/web/view.php?key=20261219026205667>)
 - 2026-12-19T08:34:00+09:00: [\[금리·물가 예측\] 러시아 ‘2월 인하 없다’…확률 7%, 하루 새 13%p 하...](<http://coinreaders.com/279893>)
 - 2026-12-19T08:02:00+09:00: [‘2조 격차’에도 이의신청 없다…정유사, 2차 정산 앞 눈치](<https://www.sentv.co.kr/article/view/sentv202612180179>)
 - 2026-12-19T07:01:00+09:00: [마지막 탈출 기회? “다시 18만전자 되려면 30년 걸릴 수도”…비관적 ...](<https://www.sedaily.com/article/20128702?ref=naver>)
@@ -46,8 +48,8 @@
 - 2026-12-18T20:15:37+00:00: [\[심층진단\] 인천보다 300원 저렴했던 영종도 기름값…9개월 만에 가격 경쟁력 역전 - 영종뉴스](<https://news.google.com/rss/articles/CBMibEFVX3lxTE1fZWh6TkFuZ2REMGI4V2wyMTRGUEFSY2xtQ3JwWk9BWm9zUDJUTm5NaUlSaHdkcGZFU2lGdUMzaWJvRHhuUElyeTM2MXpCQkFkbzlJSmZFTDJpcGIwbmdkS2NWVW5VaXJvVkZoLQ?oc=5>)
 - 2026-12-18T17:00:00+09:00: [\[A 주간 서머리\] 경제·산업계 "우리은행 개인정보 유출...삼성전자 DX부...](<https://www.asiaa.co.kr/news/articleView.html?idxno=276674>)
 - 2026-12-18T16:58:00+09:00: [SK이노베이션, 인천석화 지분 50% 매각 결정···비톨과 공동경영](<http://www.finomy.com/news/articleView.html?idxno=270480>)
-- 2026-12-18T16:30:00+09:00: [SK이노베이션, 비톨과 SK인천석유화학 공동경영](<http://amenews.kr/news/view.php?idx=69198>)
 - 2026-12-18T16:30:00+09:00: [SK이노베이션, 비톨과 SK인천석유화학 공동경영…원유 조달·수출 경쟁...](<https://www.metroseoul.co.kr/article/20261218500375>)
+- 2026-12-18T16:30:00+09:00: [SK이노베이션, 비톨과 SK인천석유화학 공동경영](<http://amenews.kr/news/view.php?idx=69198>)
 - 2026-12-18T13:50:00+09:00: [SK하이닉스·SK이노베이션, 용인 반도체 클러스터 상생협력 강화 MOU·비...](<https://www.wsobi.com/news/articleView.html?idxno=400637>)
 - 2026-12-18T13:34:00+09:00: [SK이노베이션 인천석유화학 지분 팔아도 자금 부담 여전, 정승일 '정유업...](<https://www.businesspost.co.kr/BP?command=article_view&num=454825>)
 - 2026-12-18T11:00:00+09:00: [\[The View\]'로켓과 깃털'에 죄를 묻기 전에](<https://view.asiae.co.kr/article/2026121415473099210>)
@@ -65,7 +67,5 @@
 - 2026-12-17T19:51:00+09:00: [SK이노, 비톨에 인천석화 지분 50% 매각…1조원대 현금 확보](<https://biz.chosun.com/industry/company/2026/12/17/GAFLMRLQIJCQRC4VSMR3DQWSHA/?utm_source=naver&utm_medium=original&utm_campaign=biz>)
 - 2026-12-17T18:24:00+09:00: [SK이노베이션 글로벌 기업 '비톨' 전략적 투자 유치, SK인천석유화학 지...](<https://www.businesspost.co.kr/BP?command=article_view&num=454786>)
 - 2026-12-17T18:14:00+09:00: [\[Biz 포커스\] 비톨에 인천석화 50% 넘긴 SK이노…'재무 개선·원유 다각...](<https://www.newsian.co.kr/news/articleView.html?idxno=103436>)
-- 2026-12-17T18:12:00+09:00: [SK이노베이션, 비톨에 SK인천석유화학 지분 50% 매각···글로벌 공동경...](<https://www.smartbizn.com/news/articleView.html?idxno=162820>)
-- 2026-12-17T18:04:00+09:00: [SK이노, 비톨과 SK인천석유화학 공동경영… 9185억원 규모 지분 매각](<https://www.industrynews.co.kr/news/articleView.html?idxno=91765>)
 
 기사 제목은 언론의 표현입니다. 분류·판단의 확정 근거로 사용하기 전 원문과 담당자 검토가 필요합니다.

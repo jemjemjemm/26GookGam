@@ -1,18 +1,18 @@
-# D-Issue 최신 수집 보고 | 2026-12-22T19:01:44.532576+09:00
+# D-Issue 최신 수집 보고 | 2026-12-23T02:30:36.935543+09:00
 
 검토 대기 초안 · 제목·링크 관측 기준 · 사건의 확정 사실이나 본문 AI 분석이 아닙니다.
 
-수집 기사: 3150건 / 네이버 누적: 2197건 / 이번 네이버 신규: 7건.
+수집 기사: 3153건 / 네이버 누적: 2199건 / 이번 네이버 신규: 2건.
 판단 기준: 보관 장부의 기사 URL 단위 집계. RSS와 네이버의 전재·중복 보도가 포함될 수 있습니다.
 
 네이버 연결: 실제 응답 확인 / 검색 조회: 84회 / 수집 범위 상태: partial.
 판단 기준: 페이지 응답 성공으로 연결을 확인합니다. 검색 상한·오류가 있으면 전체 수집 완료로 해석하지 않습니다.
 
 ## 회사별 제목 노출
-- SK: 632/3150건 (20.1%)
-- 현대오일뱅크: 471/3150건 (15.0%)
-- GS: 27/3150건 (0.9%)
-- S-OIL: 33/3150건 (1.0%)
+- SK: 632/3153건 (20.0%)
+- 현대오일뱅크: 471/3153건 (14.9%)
+- GS: 27/3153건 (0.9%)
+- S-OIL: 33/3153건 (1.0%)
 판단 기준: 회사명 제목 언급 기사 ÷ 수집 기사 ×100. 복수 회사 언급 가능. 책임·부정·실제 도달률이 아닙니다.
 
 ## 검색별 수집 범위
@@ -21,7 +21,7 @@
 - 정유 가격정보: 13페이지, 기준일 이후 1000건, 상태 api_limit
 - SK에너지 담합: 6페이지, 기준일 이후 471건, 상태 scope_boundary_reached
 - 현대오일뱅크 담합: 6페이지, 기준일 이후 457건, 상태 scope_boundary_reached
-- SK에너지 현대오일뱅크: 13페이지, 기준일 이후 961건, 상태 scope_boundary_reached
+- SK에너지 현대오일뱅크: 13페이지, 기준일 이후 962건, 상태 scope_boundary_reached
 - 에스케이 에너지 담합: 1페이지, 기준일 이후 1건, 상태 scope_boundary_reached
 - 현대 오일뱅크 담합: 6페이지, 기준일 이후 457건, 상태 scope_boundary_reached
 - 정유 리니언시: 1페이지, 기준일 이후 25건, 상태 scope_boundary_reached
@@ -37,6 +37,8 @@
 댓글·SNS·방송 실제 수집 및 공식 브리핑 원문 연결 대기. 미관측을 무반응으로 해석하지 않습니다. 법 위반·대상·수치의 확정 서술은 보류합니다.
 
 ## 최근 수집 기사 30건
+- 2026-12-23T00:32:00+09:00: [\[돈 버는 탄소 중립 (44)\] 폐식용유로 비행기를 띄운다고? 지속가능항공...](<https://www.news2day.co.kr/article/20261222500201>)
+- 2026-12-22T22:36:00+09:00: [\[오늘의운세\] 12월 23일 띠별재물운세](<https://www.topstarnews.net/news/articleView.html?idxno=16307246>)
 - 2026-12-22T16:16:00+09:00: [공정위, 내년에도 먹거리 담합 정조준…불공정행위 엄단](<https://www.pinpointnews.co.kr/news/articleView.html?idxno=516795>)
 - 2026-12-22T16:02:00+09:00: [기름값 누르던 최고가격제 단계적 해제…휘발유부터 풀리나](<http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220128&t=NN>)
 - 2026-12-22T14:51:00+09:00: [물가안정 기여 이주섭 국장·1200억 사기조직 검거 김민규 경위 근정훈...](<https://www.fnnews.com/news/202612221446384498>)
@@ -56,16 +58,14 @@
 - 2026-12-22T08:46:00+09:00: [증권사 AI가 일제히 매도에 나선다면…금융시장 새 뇌관 ‘알고리즘 쏠...](<https://www.thepowernews.co.kr/view.php?ud=202612211443477965de3f0aa1be_7>)
 - 2026-12-22T08:00:20+00:00: [정유ㆍ석화, 유가 통제 후폭풍…석유 최고가격제 10개월ㆍ산단 사업재편 1년 ‘청구서’ - 대한경제](<https://news.google.com/rss/articles/CBMic0FVX3lxTFByYjUzaXdjYVFVa1FBWWd2LUhDR3hjQnVEblFrMC1paU1nWURqNUJFeGlmSmI0MDEwMnQwU3U3Q0ZnbUZ2WkpqOVpxOXlDRDZKRUMwcHB1XzZHXzJHZUxPdXV4Q0N3cWFHMTNEZTZVNHhzN0E?oc=5>)
 - 2026-12-22T08:00:00+09:00: [\[결산 2026 정유·중화학⑧\] 호르무즈 봉쇄에 엇갈린 정유·석화...美 현...](<https://www.asiaa.co.kr/news/articleView.html?idxno=277067>)
-- 2026-12-22T07:00:00+09:00: [\[Who Is ?\] 정태순 장금상선 대표이사 회장](<https://www.businesspost.co.kr/BP?command=article_view&num=454543>)
+- 2026-12-22T07:02:00+00:00: [기름값 누르던 최고가격제 단계적 해제…휘발유부터 풀리나 - 한국경제TV](<https://news.google.com/rss/articles/CBMid0FVX3lxTE9mNU1VTG54UVFVUWM3RHVja2tnQWNrQUVTWmVxck1jWnNKTkp3OXpZazlKRUZaSWEwTTQteWlGZHk5bjR0Mkg3dDdCNm8tdk5yV0xrQVJGSnFBUlE1SHZMYkYybzM0Vzl0QWNUVmNIN0VJLXU4ejVz?oc=5>)
 - 2026-12-22T07:00:00+09:00: [\[Who Is ?\] 박성철 두산밥캣 대표이사 부회장](<https://www.businesspost.co.kr/BP?command=article_view&num=451951>)
+- 2026-12-22T07:00:00+09:00: [\[Who Is ?\] 정태순 장금상선 대표이사 회장](<https://www.businesspost.co.kr/BP?command=article_view&num=454543>)
 - 2026-12-22T03:34:00+09:00: [유럽 정보기관, 우크라이나 공습 정보 미국에 제공 중단](<https://www.g-enews.com/view.php?ud=20261222033137593020990b2dc5_1>)
 - 2026-12-21T23:00:00+00:00: [\[결산 2026 정유·중화학⑧\] 호르무즈 봉쇄에 엇갈린 정유·석화...美 현지 진출 나선 조선·철강 - 아시아에이](<https://news.google.com/rss/articles/CBMiakFVX3lxTE5jMGEtd2NFellqVjRTVkNlWV9sbGZEYTFFdTZGZWdvRGNDOE9PWS1DNjN6dDZnaVlXdlpNcUlpNmxQdU5rQS1EalNOYmdLSVJ3OFQ4X1VwRFFRTl9mczNPeHc1RU1meG91R0HSAW5BVV95cUxPVWtoSDlHbWJPd1BZYzlMeGlTNjRMZ0J4MkVvZC1zZVpicmpXMzJDZUVrNzRnU2wxZ1A5T0pVcWZuVlZsUDc4VlptREdMdW91aUJIRlEwc2I5UUl6d3BTYWZZeUVnVXZWNHVkT2N2QQ?oc=5>)
 - 2026-12-21T19:34:00+09:00: [\[글로벌 리스크 예측\] 호르무즈 ‘내년 말 정상화’ 30%…하루 새 5%p 내...](<http://coinreaders.com/280263>)
 - 2026-12-21T16:40:00+09:00: [산업계 부담 키운 한·미 정상회담…무역적자 다시 꺼낸 트럼프](<https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612201409541240065>)
 - 2026-12-21T16:33:00+09:00: [충북 휘발유 가격 9개월 만에 1700원대 내려오나](<http://www.inews24.com/view/9990444>)
 - 2026-12-21T16:32:00+09:00: [정부, 부탄 판매부과금 면제 2개월 연장… 동절기 연료비 부담 완화](<http://www.the-biz.co.kr/news/articleView.html?idxno=733810>)
-- 2026-12-21T16:06:00+09:00: [\[2026결산/증권\] 역대급 증시 활황에 웃고 해킹 사태에 흔들린 '증권업계...](<https://www.smartbizn.com/news/articleView.html?idxno=163049>)
-- 2026-12-21T15:38:00+09:00: [수소경제, 보급 중심에서 산업 수요·경제성 중심으로…제2차 기본계획...](<https://www.energydaily.co.kr/news/articleView.html?idxno=206384>)
-- 2026-12-21T15:34:00+09:00: [2030년 SAF 혼합률 3%냐 5%냐···정유사, 전용공장 투자 고심](<https://www.newsway.co.kr/news/view?ud=2026122114531926436>)
 
 기사 제목은 언론의 표현입니다. 분류·판단의 확정 근거로 사용하기 전 원문과 담당자 검토가 필요합니다.

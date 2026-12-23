@@ -1,18 +1,18 @@
-# D-Issue 최신 수집 보고 | 2026-12-24T01:58:53.736360+09:00
+# D-Issue 최신 수집 보고 | 2026-12-24T06:54:37.268003+09:00
 
 검토 대기 초안 · 제목·링크 관측 기준 · 사건의 확정 사실이나 본문 AI 분석이 아닙니다.
 
-수집 기사: 3172건 / 네이버 누적: 2210건 / 이번 네이버 신규: 1건.
+수집 기사: 3175건 / 네이버 누적: 2212건 / 이번 네이버 신규: 2건.
 판단 기준: 보관 장부의 기사 URL 단위 집계. RSS와 네이버의 전재·중복 보도가 포함될 수 있습니다.
 
 네이버 연결: 실제 응답 확인 / 검색 조회: 85회 / 수집 범위 상태: partial.
 판단 기준: 페이지 응답 성공으로 연결을 확인합니다. 검색 상한·오류가 있으면 전체 수집 완료로 해석하지 않습니다.
 
 ## 회사별 제목 노출
-- SK: 632/3172건 (19.9%)
-- 현대오일뱅크: 472/3172건 (14.9%)
-- GS: 27/3172건 (0.9%)
-- S-OIL: 33/3172건 (1.0%)
+- SK: 632/3175건 (19.9%)
+- 현대오일뱅크: 472/3175건 (14.9%)
+- GS: 27/3175건 (0.9%)
+- S-OIL: 33/3175건 (1.0%)
 판단 기준: 회사명 제목 언급 기사 ÷ 수집 기사 ×100. 복수 회사 언급 가능. 책임·부정·실제 도달률이 아닙니다.
 
 ## 검색별 수집 범위
@@ -27,7 +27,7 @@
 - 정유 리니언시: 1페이지, 기준일 이후 25건, 상태 scope_boundary_reached
 - 정유 자진신고: 1페이지, 기준일 이후 37건, 상태 scope_boundary_reached
 - 정유 공정위: 4페이지, 기준일 이후 271건, 상태 scope_boundary_reached
-- 유가 담합: 8페이지, 기준일 이후 565건, 상태 scope_boundary_reached
+- 유가 담합: 8페이지, 기준일 이후 566건, 상태 scope_boundary_reached
 - 기름값 담합: 3페이지, 기준일 이후 181건, 상태 scope_boundary_reached
 - 휘발유 담합: 5페이지, 기준일 이후 358건, 상태 scope_boundary_reached
 - 경유 담합: 5페이지, 기준일 이후 359건, 상태 scope_boundary_reached
@@ -37,6 +37,8 @@
 댓글·SNS·방송 실제 수집 및 공식 브리핑 원문 연결 대기. 미관측을 무반응으로 해석하지 않습니다. 법 위반·대상·수치의 확정 서술은 보류합니다.
 
 ## 최근 수집 기사 30건
+- 2026-12-24T06:02:00+09:00: [역대급 호황 뒤 급제동…증권사 승부처는 ‘운용’ \[2026년 자본시장 결...](<https://www.kukinews.com/article/view/kuk202612220213?mtm_campaign=naver>)
+- 2026-12-24T02:10:00+09:00: [이란 전쟁에 엇갈린 러시아·중국 이해관계…종전 시점이 협력 변수](<https://www.tokenpost.kr/news/economy/459688>)
 - 2026-12-24T00:02:00+09:00: [해도 안해도 찝찝…정유사, 최고가격 보전액 이의 신청 고민](<https://www.joongang.co.kr/article/25490362>)
 - 2026-12-23T16:30:00+09:00: [정유업계, "호실적에도 속앓이"...최고가격제 빗장 내년엔 풀릴까](<https://www.mediapen.com/news/view/1146715>)
 - 2026-12-23T16:28:00+09:00: [기름값 또 내릴까…국제유가 반등에 추가 인하 '안갯속'](<https://www.mt.co.kr/economy/2026/12/23/2026122315350946749>)
@@ -48,10 +50,11 @@
 - 2026-12-23T09:06:00+09:00: [\[2026 K-산업 결산 ② 정유·석화\] 꺾인 수출, 5.6조 청구서…'최고가·담...](<https://www.newsian.co.kr/news/articleView.html?idxno=103700>)
 - 2026-12-23T07:29:46+00:00: [정유업계, "호실적에도 속앓이"...최고가격제 빗장 내년엔 풀릴까 - 미디어펜](<https://news.google.com/rss/articles/CBMiVEFVX3lxTE16cU1XdnZBZ0NTZ1NmT1ZyWUJ4WjBJX2pkWXh6c1ZhbVZ4VHA2aUR1SFZZZS02ZGFtYzF0WUdBUWpZU2RfaVF5QUxhM2VNNkszVEZqa9IBWEFVX3lxTE55b1NxUl9ZeWxVNFRQdEhRT2xCUVRtNlczeThyR3dkckJQUnRYTV82RTM3ejVWNEdEbWNUcDRnQVlNZU80cjFTN1pGY2FIZHdraXJibkxPQXU?oc=5>)
 - 2026-12-23T07:10:59+00:00: [하자니 정부 눈치, 안 하자니 배임 우려…손실보전 이의신청 앞둔 정유사들의 딜레마 - 중앙일보](<https://news.google.com/rss/articles/CBMiVkFVX3lxTE15enloQU1kLWR4M01FakM2TFFZaTlxUWxpMVozYVFROGZ5STVZWkdKX1c2RGViR1ZTRnY0dWVlbFVhcnpSTmY0YmdUMnE5WGgyRjVWcjhB?oc=5>)
+- 2026-12-23T07:10:00+00:00: [하자니 정부 눈치, 안 하자니 배임 우려…손실보전 이의신청 앞둔 정유사들의 딜레마 - 미주중앙일보](<https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TOW5pM0QzZ2ltUkRZeEduRHIxS19ZQUNNeVJSb1hJbWMtcTg4dGdBU2lQZnhsZTMwUjg1cE9pVTFpUXFzR01Db01fR1N0d1hMSU9sU05sdFY3Q01iUUFuRUFB?oc=5>)
 - 2026-12-23T07:02:00+09:00: [K-화학, ‘반짝 호황’ 벌써 끝났다 … LG·롯데·한화, 자산매각·자본...](<https://www.ceoscoredaily.com/page/view/2026122213303882888>)
 - 2026-12-23T06:13:00+00:00: [석유 최고가격제 조기 종료 시사…정유업계 '환영' 분위기 - 뉴스핌](<https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RZXpJa0xZZVRGSEEzWjZIR0d1TThIVC05OHZhd3djNUlDR2ZvYzh3NVAwUmJSa0N3dUdWazJvSjVBVV9wSXJFNTgtejRueWM0ZHpjSHNnbGV1T2Qt?oc=5>)
-- 2026-12-23T05:10:00+00:00: [\[2026년 석유산업 결산\] 글로벌 수급난에 정유사 역대급 이익…정부, 원가 기준 손실 보전 ‘언발란스’ - 에너지플랫폼뉴스](<https://news.google.com/rss/articles/CBMibEFVX3lxTE9uaXctdW5LV3V3NVlZTUluaThuRDdaZXc2N1IxZkZPQU93U0NXN2lHaDhYaS1BQTBjLUIzNVBJZ0tlS2NXeVpmNFNoQjNFdVZQSzJtOEEwdTU3X2dFZ0QwQWdJb3dpazZTeExFaNIBcEFVX3lxTFAtVUZPdnVWdlZOM3hRcU5LU1dNek03WlNoS0JEd2MtZkV5enhMR0o3WEFYSnJEN3AtTmh6UXI2S2Y1Tmt1YlU3b0NybXdNNjFYUVc0S3ctZ0FBWmd5YmdtNDVVZW5QR0prbzBCOVFqRUQ?oc=5>)
 - 2026-12-23T05:10:00+00:00: [\[2026년 석유산업 결산\] 글로벌 수급난에 정유사 역대급 이익…정부, 원가 기준 손실 보전 ‘언발란스’ - 에너지플랫폼뉴스](<https://news.google.com/rss/articles/CBMibkFVX3lxTE1wakhxTm5PQVpTeWJIMjhobGhjWFVTbThRUlkyQ2NPWjIyd0NCaHhQMVhuNmlnRlcybVViM3c3ZDNlS2Z3SjdXejdnT1lqd2lCYi01MUNOT2VqUVZsRmZTTk1vZXRWS3BJTV9felJ30gFwQVVfeXFMUC1VRk92dVZ2Vk4zeFFxTktTV016TTdaU2hLQkR3Yy1mRXl6eExHSjdYQVhKckQ3cC1OaHpRcjZLZjVOa3ViVTdvQ3Jtd002MVhRVzRLdy1nQUFaZ3liZ200NVVlblBHSmtvMEI5UWpFRA?oc=5>)
+- 2026-12-23T05:10:00+00:00: [\[2026년 석유산업 결산\] 글로벌 수급난에 정유사 역대급 이익…정부, 원가 기준 손실 보전 ‘언발란스’ - 에너지플랫폼뉴스](<https://news.google.com/rss/articles/CBMibEFVX3lxTE9uaXctdW5LV3V3NVlZTUluaThuRDdaZXc2N1IxZkZPQU93U0NXN2lHaDhYaS1BQTBjLUIzNVBJZ0tlS2NXeVpmNFNoQjNFdVZQSzJtOEEwdTU3X2dFZ0QwQWdJb3dpazZTeExFaNIBcEFVX3lxTFAtVUZPdnVWdlZOM3hRcU5LU1dNek03WlNoS0JEd2MtZkV5enhMR0o3WEFYSnJEN3AtTmh6UXI2S2Y1Tmt1YlU3b0NybXdNNjFYUVc0S3ctZ0FBWmd5YmdtNDVVZW5QR0prbzBCOVFqRUQ?oc=5>)
 - 2026-12-23T04:41:32+00:00: [최고가격제 푼다지만 못 웃는 정유업계..손실보전 30% 갈등·수출 완화 촉구 - 한국정경신문](<https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sR1p1c1pjTXI1SUpPZHNUb2Z5ZGhDc3NNQW1YeGxyNUxvZzgwZTRzU1FiZXdnWmJ5LWRtUWRxSGpsN0U0VExNODQyUGRYa2FRbFE?oc=5>)
 - 2026-12-23T04:02:00+09:00: [\[2026 증권가 10대 뉴스\] '만스피' 꿈꾸다 반토막…반도체에 웃고 운 여...](<https://www.news2day.co.kr/article/20261222500010>)
 - 2026-12-23T00:32:00+09:00: [\[돈 버는 탄소 중립 (44)\] 폐식용유로 비행기를 띄운다고? 지속가능항공...](<https://www.news2day.co.kr/article/20261222500201>)
@@ -64,8 +67,5 @@
 - 2026-12-22T12:34:00+09:00: [1200억 사기단 잡고 신약 허가 125일 단축…민생 지킨 공무원 포상](<https://view.asiae.co.kr/article/2026122212064099624>)
 - 2026-12-22T12:06:00+09:00: [9000여명 울린 다단계 사기 조직 소탕…올해의 ‘대한민국 공무원상’ ...](<https://www.gosiweek.com/article/1065582118192246>)
 - 2026-12-22T12:02:00+09:00: [다단계 사기범 검거부터 신약 허가 단축까지…공무원 66명 포상](<https://www.viva100.com/article/20261222500337>)
-- 2026-12-22T11:45:00+09:00: [일자리 11.5조 투입 ‘239만명+α’ 고용 지원…청년 지원금 2.5배 ↑ \[20...](<https://biz.heraldcorp.com/article/10977169?ref=naver>)
-- 2026-12-22T11:25:00+09:00: [‘성장→민생’ 구심점 전환…일자리 11.5조 투입 239만명+α 고용 뒷받...](<https://biz.heraldcorp.com/article/10977093?ref=naver>)
-- 2026-12-22T11:18:00+09:00: [9개월 넘긴 석유 최고가격제…정부, 내년 단계적 해제 추진](<https://www.sisajournal.com/news/articleView.html?idxno=398364>)
 
 기사 제목은 언론의 표현입니다. 분류·판단의 확정 근거로 사용하기 전 원문과 담당자 검토가 필요합니다.
